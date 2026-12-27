@@ -29,15 +29,6 @@ section.content{padding:74px 0;border-top:1px solid var(--line)}.section-head{ma
 @media(max-width:540px){.wrap{width:calc(100% - 30px)}.grid,.formats{grid-template-columns:1fr}.hero{padding-top:42px}.visual{min-height:300px}.cta{padding:27px 22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-.photo-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;margin-top:30px}
-.photo-card{position:relative;min-height:300px;overflow:hidden;border:1px solid var(--line);border-radius:20px;background:#211d38}
-.photo-card img{display:block;width:100%;height:100%;min-height:300px;object-fit:cover;transition:transform .5s ease;opacity:.9}
-.photo-card:hover img{transform:scale(1.035)}
-.photo-card:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#100e1ddd);pointer-events:none}
-.photo-caption{position:absolute;z-index:1;left:20px;right:20px;bottom:17px}
-.photo-caption b{display:block;font-size:17px}
-.photo-caption a{font-size:12px;color:#d5c8ff;text-decoration:none}
-@media(max-width:700px){.photo-grid{grid-template-columns:1fr}.photo-card,.photo-card img{min-height:250px}}
 </style>
 </head>
 <body>
@@ -53,10 +44,7 @@ section.content{padding:74px 0;border-top:1px solid var(--line)}.section-head{ma
 <article class="card"><div class="ico">↻</div><h3>Manual and bulk printing</h3><p>Print from an individual WooCommerce order or use bulk actions when you need to reprint several orders.</p></article>
 </div></div></section>
 
-<section class="content" id="printing-scenes"><div class="wrap"><div class="section-head"><span class="eyebrow">From online order to printed paper</span><h2>Made for the everyday work behind your store.</h2><p>Whether you manage orders at a counter or print receipts at the point of sale, Prylixa helps bring the digital order and physical workflow together.</p></div><div class="photo-grid">
-<article class="photo-card"><img src="https://images.unsplash.com/photo-1726661025462-b0ddd7a363a8?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=1400" alt="Small business point-of-sale setup with a receipt printer" loading="lazy" decoding="async"><div class="photo-caption"><b>Point-of-sale printing</b><a href="https://unsplash.com/photos/a-person-using-a-machine-to-cut-tomatoes-RdvqSIoowQg" target="_blank" rel="noopener">Photo via Unsplash</a></div></article>
-<article class="photo-card"><img src="https://images.unsplash.com/photo-1769449771082-07dcd4a8d8d0?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=1100" alt="Modern reception desk with computer and printer" loading="lazy" decoding="async"><div class="photo-caption"><b>A connected workspace</b><a href="https://unsplash.com/photos/reception-desk-with-computer-and-printer-XFAjgdedXhs" target="_blank" rel="noopener">Photo via Unsplash</a></div></article>
-</div></div></section>
+
 
 <section class="content" id="workflow"><div class="wrap split"><div><span class="eyebrow">Up and running in minutes</span><h2>Connect once. Let orders flow.</h2><p class="muted">Prylixa has two parts that work together: a WooCommerce plugin that creates print jobs, and a Windows Agent that receives and sends them to your printer.</p></div><div class="flow">
 <div class="flow-item"><span class="number">01</span><div><b>Install the WordPress plugin</b><p>Add Prylixa Connector for WooCommerce to your store and activate it.</p></div></div>
